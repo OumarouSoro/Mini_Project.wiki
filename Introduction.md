@@ -11,5 +11,6 @@ In bacteria, genes responsible for antibiotic resistance and virulence can be fo
 4. **Integrons**: These genetic elements are platforms that can capture, integrate, and express gene cassettes. Integrons often contain genes for antibiotic resistance, and they play a role in the acquisition and dissemination of resistance genes among bacteria.
 Studies have shown that ESBL genes can be found not only in _E. coli_ strains from clinical origin but also from environmental sources like wastewater as they serve as vast reservoirs and environmental suppliers of ARB and antimicrobial resistance genes (ARGs).
 # Objective
-The aim of the present study was to investigate the resistome in a Wastewater treatment plants (WWTP) of pharmaceutical industry in China through whole genome sequencing (WGS)
-and metagenomic approaches. 
+The aim of the study was to investigate the resistome in a Wastewater treatment plants (WWTP) of pharmaceutical industry in China through whole genome sequencing (WGS) and metagenomic approaches. 
+
+The objective of the mini-project is to reproduce the dry lab analysis of this paper especially **Strain typing, Resistance determinants screening, and phylogeny**.
