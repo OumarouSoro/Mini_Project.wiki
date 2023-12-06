@@ -1,1 +1,0 @@
-As part of the bioinformatics training, we undertook this mini-project to reproduce the dry lab analysis of this paper _Whole Genome Sequencing of Extended-Spectrum Beta-Lactamase (ESBL)-Producing Escherichia coli Isolated from a Wastewater Treatment Plant in China_
