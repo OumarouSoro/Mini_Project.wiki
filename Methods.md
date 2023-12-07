@@ -161,6 +161,7 @@ cat E_coli_Sequence_Types.tsv
 
    ### Interpretation
  The Sequence typing generated eight different STs. The strains that classified to ST405 and ST155 were accounted for 55.56% (n = 10). The STs represented by two strains were ST1193 (n = 2) and ST167 (n = 2). The remaining strains (n = 4) were singletons and represented their own ST.
+###### Note:
 These results are identical to those of the other findings.
 
   # Step 3: AMR, virulence genes, and plasmids screening
