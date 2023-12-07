@@ -1,5 +1,46 @@
 # Step 1: Downloading the assembled files from ncbi BioProject
 The assembled genome have been downloaded in .fna format.
+### Output
+```
+ ├──  ncbi_dataset
+    ├── GCF_003000935.1
+      ── GCF_003000935.1_ASM300093v1_genomic.fna
+    ├── GCF_003000855.1
+      ── GCF_003000855.1_ASM300085v1_genomic.fna
+    ├── GCF_003001075.1
+      ── GCF_003001075.1_ASM300107v1_genomic.fna
+    ├── GCF_003000835.1
+      ── GCF_003000835.1_ASM300083v1_genomic.fna
+    ├── GCF_003001055.1
+      ── GCF_003001055.1_ASM300105v1_genomic.fna
+    ├── GCF_003000775.1
+      ── GCF_003000775.1_ASM300077v1_genomic.fna
+    ├── GCF_003001025.1
+      ── GCF_003001025.1_ASM300102v1_genomic.fna
+    ├── GCF_003000815.1
+      ── GCF_003000815.1_ASM300081v1_genomic.fna
+    ├── GCF_003000945.1
+      ── GCF_003000945.1_ASM300094v1_genomic.fna
+    ├── GCF_003001155.1
+      ── GCF_003001155.1_ASM300115v1_genomic.fna
+    ├── GCF_003000975.1
+      ── GCF_003000975.1_ASM300097v1_genomic.fna
+    ├── GCF_003001125.1
+      ── GCF_003001125.1_ASM300112v1_genomic.fna
+    ├── GCF_003001115.1
+      ── GCF_003001115.1_ASM300111v1_genomic.fna
+    ├── GCF_003001085.1
+      ── GCF_003001085.1_ASM300108v1_genomic.fna
+    ├── GCF_003000865.1
+      ── GCF_003000865.1_ASM300086v1_genomic.fna
+    ├── GCF_003000915.1
+      ── GCF_003000915.1_ASM300091v1_genomic.fna
+    ├── GCF_003064065.1
+      ── GCF_003064065.1_ASM306406v1_genomic.fna
+    ├── GCF_003000895.1
+      ── GCF_003000895.1_ASM300089v1_genomic.fna
+```
+
 # Step 2: Strain typing
 Strain typing refers to the process of characterizing or identifying different strains of a particular organism, such as bacteria, viruses, or fungi. It involves analyzing genetic, biochemical, or other specific features to differentiate between various subtypes or variants within a species.
 In microbiology, strain typing is crucial for understanding microbes' diversity and behaviour, especially concerning infectious diseases. The aim of this project is to reproduce the strain typing data analysis of _**Eschericia coli**_ genomes. The bacteria were isolated from wastewater treatment plants in Taizhou, China.
@@ -86,7 +127,7 @@ echo "Done"
 for i in *.fna
 do
 mlst $i -q | cut -f1, 2, 3 >> E_coli_Sequence_Types.tsv
-echo "You did a perfect job!"
+echo "Mlst performed successfully!"
 done
 
 ```
