@@ -132,6 +132,12 @@ echo "Mlst performed successfully!"
 done
 
 ```
+### Output
+To open the mlst results file named E_coli_Sequence_Types.tsv, used the following command
+```
+cat E_coli_Sequence_Types.tsv
+```
+
   # Step 3: AMR, virulence genes, and plasmids screening
 AMR stands for antimicrobial resistance, a significant global health concern. It refers to the ability of microorganisms (such as bacteria, viruses, parasites, and fungi) to resist the effects of medications designed to kill them or inhibit their growth.
 When microbes become resistant to antimicrobial drugs, infections become more difficult to treat, leading to prolonged illness, increased healthcare costs, and higher mortality rates. Overuse and misuse of antimicrobial drugs in both humans and animals, as well as poor infection prevention and control practices, contribute to the development of antimicrobial resistance.
