@@ -1,13 +1,5 @@
 # Step 1: Downloading the assembled files from ncbi BioProject
 The assembled genome have been downloaded in .fna format.
-#First, create a conda environment
- conda create -n ncbi_datasets
-#Then, activate your new environment
-conda activate ncbi_datasets
-#Finally, install the datasets conda package
-conda install -c conda-forge ncbi-datasets-cli
-#Downloading the assembled files from ncbi BioProject
-datasets download genome accession PRJNA433283 --filename E_coli.zip
 # Step 2: Strain typing
 Strain typing refers to the process of characterizing or identifying different strains of a particular organism, such as bacteria, viruses, or fungi. It involves analyzing genetic, biochemical, or other specific features to differentiate between various subtypes or variants within a species.
 In microbiology, strain typing is crucial for understanding microbes' diversity and behaviour, especially concerning infectious diseases. The aim of this project is to reproduce the strain typing data analysis of _**Eschericia coli**_ genomes. The bacteria were isolated from wastewater treatment plants in Taizhou, China.
@@ -129,3 +121,6 @@ To address this issue, a multidisciplinary approach is required, involving healt
 echo "ARG screening was done successfully!"
 
 ```
+# Step 4: Phylogeny
+Phylogeny refers to the evolutionary history and relationships among a group of organisms. A phylogenetic tree shows the evolutionary connections between different species, depicting how they have evolved and diverged from a common ancestor over time. Scientists use various methods, including molecular biology, genetics, morphology, and fossil records, to reconstruct phylogenetic trees and understand the evolutionary relationships among different species. These trees help us comprehend the evolutionary paths, genetic connections, and diversity of life on Earth.
+To determine the relatedness between the 18 _E. coli_ strains, we used an online tool called [CSIPhylogeny](https://cge.food.dtu.dk/services/CSIPhylogeny/) that build the tree based on Single Nucleotide Polymorphisms (SNPs). It calls SNPs, filters them, does site validation, and infers a phylogeny based on the concatenated alignment of the high-quality SNPs.
