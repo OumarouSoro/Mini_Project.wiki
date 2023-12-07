@@ -195,6 +195,33 @@ To address this issue, a multidisciplinary approach is required, involving healt
 echo "ARG screening was done successfully!"
 
 ```
+### Output
+#### AMR genes
+
+|STs|Beta-lactam|Aminoglycosides|sulfonamides|Tetracycline|MLS B|Fluoroquinolne|Fosfomycin|Phenicol|Trimetroprime|colistin|
+|:- |:- |:- |:- |:- |:- |:- |:-|:- |:- |:- |
+| 88 |  | | | | | | | | | |
+|1722| | | | | | | | | | |
+| 155| | | | | | | | | | |
+| 405 | | | | | | | | | | |
+|38 | | | | | | | | | | | |  
+| 155 | |  | | | | | | |  | | 
+| 167 | | | | | | | | |  | | 
+| 1193 |  |  | | | | | | |  | | 
+| 155 |  |  | | | | | | |  | | 
+| 405 | |  | | | | | | |  | | 
+| 744 |  |  | | | | | | |  | | 
+| 405 |  |  | | | | | | |  | | 
+| 1193 |  |  | | | | | | |  | | 
+| 405|  | | | | | | | |  | | 
+| 167 | | | | | | | | |  | | 
+| 405 |  | | | | | | | |  | | 
+| 155 |  |  | | | | | | |  | | 
+| 405 |  |  | | | | | | |  | | 
+
+
+
+
 # Step 4: Phylogeny
 Phylogeny refers to the evolutionary history and relationships among a group of organisms. A phylogenetic tree shows the evolutionary connections between different species, depicting how they have evolved and diverged from a common ancestor over time. Scientists use various methods, including molecular biology, genetics, morphology, and fossil records, to reconstruct phylogenetic trees and understand the evolutionary relationships among different species. These trees help us comprehend the evolutionary paths, genetic connections, and diversity of life on Earth.
 To determine the relatedness between the 18 _E. coli_ strains, we used an online tool called [CSIPhylogeny](https://cge.food.dtu.dk/services/CSIPhylogeny/) that build the tree based on Single Nucleotide Polymorphisms (SNPs). It calls SNPs, filters them, does site validation, and infers a phylogeny based on the concatenated alignment of the high-quality SNPs.
