@@ -200,13 +200,12 @@ echo "ARG screening was done successfully!"
 
 |STs|Beta-lactam|Aminoglycosides|sulfonamides|Tetracycline|MLS B|Fluoroquinolne|Fosfomycin|Phenicol|Trimetroprime|Bleomycin| Colistin|
 |:- |:- |:- |:- |:- |:- |:- |:-|:- |:- |:- |:- |
-| 88 | blaEC-13, blaCTX-M-14|aadA2, aadA1, aac(3)-IVa, aph(4)-Ia,aph(3')-Ia |sul2, sul3|tet(B) | | |fosA3 |cmlA1, floR |dfrA12 | | |
-|1722| blaEC-19, 
-blaCTX-M-27| | | | | | | | | | |
+| 88 | blaEC-13, blaCTX-M-14 |aadA2, aadA1, aac(3)-IVa, aph(4)-Ia,aph(3')-Ia |sul2, sul3|tet(B) | | |fosA3 |cmlA1, floR |dfrA12 | | |
+|1722| blaEC-19, blaCTX-M-27 | | | | | | | | | | |
 | 155|blaEC-18, blaCTX-M-14 | | | | | | | | | | |
 | 405 |blaCTX-M-15, blaEC-8 |aph(6)-Id, aph(3'')-Ib | sul2|tet(A) | | | |floR  | | | |
 |38 |blaEC-8, blaCTX-M-14 | aadA5, aac(3)-IId |sul1 | |mph(A) | | | | | dfrA17| | |
-| 155 | blaEC-18, blaCTX-M-14| | | | | | | | | | |
+| 155 | blaEC-18, blaCTX-M-14 | | | | | | | | | | |
 | 167 |blaEC-15, blaCTX-M-15, blaCTX-M-27 |aadA5, aac(3)-IIe |sul1 | tet(B)|mph(A), erm(B) | | | |dfrA17| | |
 | 1193 |blaEC-5, blaTEM-1, blaCTX-M-14 | aph(3'')-Ib, aph(6)-Id, aac(6')-Ib-AKT, aac(3)-IId | sul2| tet(A)| | | | cmlA1| | | |
 | 155 | blaEC-18, blaCTX-M-14 | | | | | | | | | | 
@@ -216,8 +215,8 @@ blaCTX-M-27| | | | | | | | | | |
 | 1193 | blaCTX-M-14, blaEC-5 | | | | | | | | | | |
 | 405| blaCTX-M-15, blaEC-8, blaCTX-M-27 |aph(6)-Id, aph(3'')-Ib |sul2 |tet(A) | | | |floR | | | |
 | 167 | blaEC-15, blaCTX-M-15 |aadA5, aac(3)-IIe |sul1 |tet(B) |mph(A), erm(B) | | | |dfrA17| | |
-| 405 |blaEC-15, blaCTX-M-27|aadA5, aph(3'')-Ib, aph(6)-Id |sul1, sul2 |tet(A) |mph(A) | | | |dfrA17| | |
-| 155 |blaEC-18, blaCTX-M-14| | | | | | | | | | |
+| 405 |blaEC-15, blaCTX-M-27 |aadA5, aph(3'')-Ib, aph(6)-Id |sul1, sul2 |tet(A) |mph(A) | | | |dfrA17| | |
+| 155 |blaEC-18, blaCTX-M-14 | | | | | | | | | | |
 | 405 | blaEC-8, blaCTX-M-15 |aph(6)-Id, aph(3'')-Ib  |sul1 |tet(A) | | | |floR | | | |
 
 [AMR Results of the authers](https://www.frontiersin.org/files/Articles/455467/fmicb-10-01797-HTML/image_m/fmicb-10-01797-t002.jpg)
