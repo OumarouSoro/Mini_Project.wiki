@@ -224,26 +224,26 @@ echo "ARG screening was done successfully!"
 
 # Virulence genes
 
-|STs|Beta-lactam|Aminoglycosides|sulfonamides|Tetracycline|MLS B|Fluoroquinolne|Fosfomycin|Phenicol|Trimetroprime|colistin|
-|:- |:- |:- |:- |:- |:- |:- |:-|:- |:- |:- |
-| 88 |  | | | | | | | | | |
-|1722| | | | | | | | | | |
-| 155| | | | | | | | | | |
-| 405 | | | | | | | | | | |
-|38 | | | | | | | | | | | |  
-| 155 | |  | | | | | | |  | | 
-| 167 | | | | | | | | |  | | 
-| 1193 |  |  | | | | | | |  | | 
-| 155 |  |  | | | | | | |  | | 
-| 405 | |  | | | | | | |  | | 
-| 744 |  |  | | | | | | |  | | 
-| 405 |  |  | | | | | | |  | | 
-| 1193 |  |  | | | | | | |  | | 
-| 405|  | | | | | | | |  | | 
-| 167 | | | | | | | | |  | | 
-| 405 |  | | | | | | | |  | | 
-| 155 |  |  | | | | | | |  | | 
-| 405 |  |  | | | | | | |  | | 
+|STs|Virulence genes|
+|:- |:- |
+| 88 | gspC	gspD	gspE	gspF	gspG	gspH	gspI	gspJ	gspK	gspL	gspM	fimB	fimE	fimA	fimI	fimC	fimD	fimF	fimG	fimH	espX1	ompA	espL1	espX5	espX4	entA	entB	entE	entC	fepB	entS	fepD	fepG	fepC	entF	fes	fepA	entD	ybtS	ybtX	ybtQ	ybtP	ybtA	irp2	irp1	ybtU	ybtT	ybtE	fyuA	yagV/ecpE	yagW/ecpD	yagX/ecpC	yagY/ecpB	yagZ/ecpA	ykgK/ecpR fdeC	espR1	iroB	iroC	iroD	iroE	iroN	csgG	csgF	csgD	csgB	papD	papJ	papK	papE	papF	papG	iutA	iucD	iucC	iucB	iucA	papC	papH	papI	papB | 
+|1722| fyuA,	ybtE,	ybtT,	ybtU,	irp1,	irp2,	ybtA,	ybtP,	ybtQ,	ybtX,	ybtS,	espL1,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	kpsD,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	fimH,	fimG,	fimF,	fimD,	fimC,	fimI,	fimA,	fimE,	fimB,	astA,	chuS,	shuA,	chuT,	chuW,	chuX,	chuY,	chuU,	chuV,	espX4,	csgB,	csgD,	csgF,	csgG,	ompA,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	aslA,	espY2,	espY4,	espR1,	papX| 
+| 155| espL1,	espX4,	espX5,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	csgB,	csgD,	csgF,	csgG,	espX1,	ompA,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE, espR1| 
+| 405 | espY1,	espX1,	kpsD,	kpsM,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	espL1,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	espY4,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	aslA,	yagV/ecpE,	yagW/ecpD,	yagX/ecpC,	yagY/ecpB,	yagZ/ecpA,	ykgK/ecpR,	fdeC,	csgB,	csgD,	csgF,	csgG,	ompA,	espY3,	espX4,	chuV,	chuU,	chuY,	shuX,	chuW,	shuT,	shuA,	chuS,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	papB,	papI,	espX5,	espL4,	papX| 
+|38 | espL1,	csgB,	csgD,	csgF,	csgG,	ompA,	astA, espY2,	espY1,	espX1,	espX4, espX5,	kpsD	kpsM,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	espY4,	aslA,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	chuS,	shuA,	shuT,	chuW,	shuX,	chuY,	chuU,	chuV,	fimH,	fimG,	fimF,	fimD,	fimC,	fimI,	fimA,	fimE,	fimB,	espL4,	espR1,	espY3,	papX|  
+| 155 |espL1,	espX4,	espX5,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	csgB,	csgD,	csgF,	csgG,	espX1,	ompA,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	espR1 |  
+| 167 |ompA,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	espX1,	espY1,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	espL1,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	espL4,	espX4,	espX5,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	csgB,	csgD,	csgF,	csgG,	aslA,	fyuA,	ybtE,	ybtT,	ybtU,	irp1,	irp2,	ybtA,	ybtP,	ybtQ,	ybtX,	ybtS,	iucA,	iucB,	iucC,	iucD,	iutA,	papX | 
+| 1193 | csgB,	csgD,	csgF,	csgG,	ompA,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	fyuA,	ybtE,	ybtT,	ybtU,	irp1,	irp2,	ybtA,	ybtP,	ybtQ,	ybtX,	ybtS,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	kpsD,	kpsT,	kpsM,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	chuS,	chuA,	chuT,	chuW,	chuX,	chuY,	chuU,	chuV,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	vat,	aslA,	sat,	iutA,	iucD,	iucC,	iucB,	iucA,	papI,	papB,	senB,	papX |  
+| 155 |espL1,	espX4,	espX5,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	csgB,	csgD,	csgF,	csgG,	espX1,	ompA,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	espR1 |   
+| 405 |espY1,	espX1,	kpsD,	kpsM,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	espL1,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	espY4,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	aslA,	yagV/ecpE,	yagW/ecpD,	yagX/ecpC,	yagY/ecpB,	yagZ/ecpA,	ykgK/ecpR,	fdeC,	csgB,	csgD,	csgF,	csgG,	ompA,	espY3,	espX4,	chuV,	chuU,	chuY,	shuX,	chuW,	shuT,	shuA,	chuS,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	papB,	papI,	espX5,	espL4,	papX |   
+| 744 | espL1,	espY1,	espX1,	espX5,	ompA,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	csgG,	csgF,	csgD,	csgB,	aslA,	yagV/ecpE,	yagW/ecpD,	yagX/ecpC,	yagY/ecpB,	yagZ/ecpA,	ykgK/ecpR,	fdeC,	fimH,	fimG,	fimF,	fimD,	fimC,	fimI,	fimA,	fimE,	fimB,	espL4,	espX4,	iucA,	iucB,	iucC,	iucD,	iutA,	iroB,	iroC,	iroD,	iroE,	iroN |   
+| 405 | espY1,	espX1,	kpsD,	kpsM,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	espL1,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	espY4,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	aslA,	yagV/ecpE,	yagW/ecpD,	yagX/ecpC,	yagY/ecpB,	yagZ/ecpA,	ykgK/ecpR,	fdeC,	csgB,	csgD,	csgF,	csgG,	ompA,	espY3,	espX4,	chuS,	shuA,	shuT,	chuW,	shuX,	chuY,	chuU,	chuV,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	papB,	papI,	espX5,	espL4,	papX |  
+| 1193 | csgB,	csgD,	csgF,	csgG,	ompA,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	kpsD,	kpsT,	kpsM,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	chuS,	chuA,	chuT,	chuW,	chuX,	chuY,	chuU	chuV,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	vat,	aslA,	sat,	iutA,	iucD,	iucC,	iucB,	iucA,	papI,	papB,	papX, |  
+| 405|espY1, espX1,	kpsD,	kpsM,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	espL1,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	espY4,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	aslA,	yagV/ecpE,  yagW/ecpD,	yagX/ecpC,	yagY/ecpB,	yagZ/ecpA,	ykgK/ecpR,	fdeC,	csgB,	csgD,	csgF,	csgG,	ompA,	espY3,	espX4,	chuV,	chuU,	chuY,	shuX,	chuW,	shuT,	shuA,	chuS,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	papB,	papI,	espX5,	espL4,	papX  | 
+| 167 |fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	espX1,	espY1,	ompA,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	espL1,	espL4,	espX4,	espX5,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	csgB,	csgD,	csgF,	csgG,	aslA,	fyuA,	ybtE,	ybtT,	ybtU,	irp1,	irp2,	ybtA,	ybtP,	ybtQ,	ybtX,	ybtS,	yagV/ecpE,	yagW/ecpD,	yagX/ecpC,	yagY/ecpB,	yagZ/ecpA,	ykgK/ecpR,	fdeC,	iutA,	iucD,	iucC,	iucB,	iucA,	papX |  
+| 405 |csgB,	csgD,	csgF,	csgG,	aslA,	ompA,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	fyuA,	ybtE,	ybtT,	ybtU,	irp1,	irp2,	ybtA,	ybtP,	ybtQ,	ybtX,	ybtS,	espL1,	yagW/ecpD,	yagV/ecpE,	fdeC,	kpsD,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	iucA,	iucB,	iucC,	iucD,	iutA,	espL4,	senB,	fimH,	papE,	papF,	papX,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	papI,	papB,	kpsM,	espX1  | 
+| 155 |espL1,	espX4,	espX5,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	csgB,	csgD,	csgF,	csgG,	espX1,	ompA,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	espR1  |  
+| 405 |gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	kpsM,	kpsD,	papB,	papI,	espY1,	espX1,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	espL1,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	aslA,	espY4,	csgB,	csgD,	csgF,	csgG,	espY3,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	espX5,	papX,	ompA,	chuS,	shuA,	shuT,	chuW,	shuX,	chuY,	chuU,	chuV,	espX4,	espL4  |   
 
 # Plasmids
 
