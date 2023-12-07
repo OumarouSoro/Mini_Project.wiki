@@ -1,5 +1,5 @@
 # Step 1: Downloading the assembled files from ncbi BioProject
-The assembled genome have been downloaded in .fna format.
+The assembled genome have been downloaded from DDBJ/ENA/GenBank under BioProject [PRJNA433283](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA433283) in `.fna format`
 ### Output
 ```
  ├──  ncbi_dataset
@@ -44,7 +44,7 @@ The assembled genome have been downloaded in .fna format.
 # Step 2: Strain typing
 Strain typing refers to the process of characterizing or identifying different strains of a particular organism, such as bacteria, viruses, or fungi. It involves analyzing genetic, biochemical, or other specific features to differentiate between various subtypes or variants within a species.
 In microbiology, strain typing is crucial for understanding microbes' diversity and behaviour, especially concerning infectious diseases. The aim of this project is to reproduce the strain typing data analysis of _**Eschericia coli**_ genomes. The bacteria were isolated from wastewater treatment plants in Taizhou, China.
-The assembled genome files were downloaded from DDBJ/ENA/GenBank under bioproject [PRJNA433283](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA433283) in `fna format`. The analysis was performed using the command line mlst 2.23.0.
+
   ### Script for moving all fna files from different directories to the same directory
 ```
 #!/bin/bash
@@ -118,6 +118,7 @@ cp *.fna /home/soro/Assignment/ncbi_dataset/mini_project
 echo "Done"
 ```
   ### mlst Script
+The analysis was performed using the command line mlst 2.23.0.
 ```  
 #!/bin/bash
 #Authors: Oumarou Soro and Mike Mugo
