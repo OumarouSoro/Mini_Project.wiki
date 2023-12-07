@@ -138,6 +138,28 @@ To open the mlst results file named E_coli_Sequence_Types.tsv, used the followin
 cat E_coli_Sequence_Types.tsv
 ```
 
+| File name | Bacteria name | Sequence Type (STs) |
+|:- |:- |:- |
+| GCF_003000775.1_ASM300077v1_genomic.fna | ecoli_achtman_4 | 88 |
+| GCF_003000815.1_ASM300081v1_genomic.fna | ecoli_achtman_4 | 1722 |
+| GCF_003000835.1_ASM300083v1_genomic.fna | ecoli_achtman_4 | 155 |
+| GCF_003000855.1_ASM300085v1_genomic.fna | ecoli_achtman_4 | 405 |
+| GCF_003000865.1_ASM300086v1_genomic.fna | ecoli_achtman_4 | 38 |
+| GCF_003000895.1_ASM300089v1_genomic.fna | ecoli_achtman_4 | 155 |
+| GCF_003000915.1_ASM300091v1_genomic.fna | ecoli_achtman_4 | 167 |
+| GCF_003000935.1_ASM300093v1_genomic.fna | ecoli_achtman_4 | 1193 | 
+| GCF_003000945.1_ASM300094v1_genomic.fna | ecoli_achtman_4 | 155 |
+| GCF_003000975.1_ASM300097v1_genomic.fna | ecoli_achtman_4 | 405 |
+| GCF_003001025.1_ASM300102v1_genomic.fna | ecoli_achtman_4 | 744 |
+| GCF_003001055.1_ASM300105v1_genomic.fna | ecoli_achtman_4 | 405 |
+| GCF_003001075.1_ASM300107v1_genomic.fna | ecoli_achtman_4 | 1193 |
+| GCF_003001085.1_ASM300108v1_genomic.fna | ecoli_achtman_4 | 405 |
+| GCF_003001115.1_ASM300111v1_genomic.fna | ecoli_achtman_4 | 167 |
+| GCF_003001125.1_ASM300112v1_genomic.fna | ecoli_achtman_4 | 450 |
+| GCF_003001155.1_ASM300115v1_genomic.fna | ecoli_achtman_4 | 155 |
+| GCF_003064065.1_ASM306406v1_genomic.fna | ecoli_achtman_4 | 405 |
+
+
   # Step 3: AMR, virulence genes, and plasmids screening
 AMR stands for antimicrobial resistance, a significant global health concern. It refers to the ability of microorganisms (such as bacteria, viruses, parasites, and fungi) to resist the effects of medications designed to kill them or inhibit their growth.
 When microbes become resistant to antimicrobial drugs, infections become more difficult to treat, leading to prolonged illness, increased healthcare costs, and higher mortality rates. Overuse and misuse of antimicrobial drugs in both humans and animals, as well as poor infection prevention and control practices, contribute to the development of antimicrobial resistance.
