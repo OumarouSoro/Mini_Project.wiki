@@ -138,7 +138,7 @@ To open the mlst results file named E_coli_Sequence_Types.tsv, used the followin
 cat E_coli_Sequence_Types.tsv
 ```
 
-| File name | Bacteria name | Sequence Type (STs) |
+| File name | Bacteria name | Sequence Types (STs) |
 |:- |:- |:- |
 | GCF_003000775.1_ASM300077v1_genomic.fna | ecoli_achtman_4 | 88 |
 | GCF_003000815.1_ASM300081v1_genomic.fna | ecoli_achtman_4 | 1722 |
@@ -159,6 +159,9 @@ cat E_coli_Sequence_Types.tsv
 | GCF_003001155.1_ASM300115v1_genomic.fna | ecoli_achtman_4 | 155 |
 | GCF_003064065.1_ASM306406v1_genomic.fna | ecoli_achtman_4 | 405 |
 
+   ### Interpretation
+ The Sequence typing generated eight different STs. The strains that classified to ST405 and ST155 were accounted for 55.56% (n = 10). The STs represented by two strains were ST1193 (n = 2) and ST167 (n = 2). The remaining strains (n = 4) were singletons and represented their own ST.
+These results are identical to those of the other findings.
 
   # Step 3: AMR, virulence genes, and plasmids screening
 AMR stands for antimicrobial resistance, a significant global health concern. It refers to the ability of microorganisms (such as bacteria, viruses, parasites, and fungi) to resist the effects of medications designed to kill them or inhibit their growth.
