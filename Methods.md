@@ -247,26 +247,26 @@ echo "ARG screening was done successfully!"
 
 # Plasmids
 
-|STs|Beta-lactam|Aminoglycosides|sulfonamides|Tetracycline|MLS B|Fluoroquinolne|Fosfomycin|Phenicol|Trimetroprime|colistin|
-|:- |:- |:- |:- |:- |:- |:- |:-|:- |:- |:- |
-| 88 |  | | | | | | | | | |
-|1722| | | | | | | | | | |
-| 155| | | | | | | | | | |
-| 405 | | | | | | | | | | |
-|38 | | | | | | | | | | | |  
-| 155 | |  | | | | | | |  | | 
-| 167 | | | | | | | | |  | | 
-| 1193 |  |  | | | | | | |  | | 
-| 155 |  |  | | | | | | |  | | 
-| 405 | |  | | | | | | |  | | 
-| 744 |  |  | | | | | | |  | | 
-| 405 |  |  | | | | | | |  | | 
-| 1193 |  |  | | | | | | |  | | 
-| 405|  | | | | | | | |  | | 
-| 167 | | | | | | | | |  | | 
-| 405 |  | | | | | | | |  | | 
-| 155 |  |  | | | | | | |  | | 
-| 405 |  |  | | | | | | |  | | 
+|STs|Plasmids|
+|:- |:- |
+| 88 |IncFIC(FII)_1,	IncFIB(AP001918)_1,	IncHI2A_1,	IncHI2_1,	RepA_1_pKPC-CAV1321,	Col156_1,	Col440II_1,	Col440I_1,	Col440II_1,	ColRNAI_1  | 
+|1722| IncI1_1_Alpha,	IncFII(29)_1_pUTI89,	IncFIB(AP001918)_1,	Col156_1,	Col8282_1,	Col(BS512)_1,	Col(MG828)_1,	Col(MG828)_1,	Col(MG828)_1| 
+| 155|IncB/O/K/Z_1,	IncX4_2	Col156_1,	Col(MG828)_1,	Col(MG828)_1 | 
+| 405 |IncY_1,	Col(MP18)_1 | 
+|38 | IncB/O/K/Z_1,	IncX4_2	Col156_1,	Col(MG828)_1,	Col(MG828)_1|   
+| 155 |IncFIA_1,	IncFIB(AP001918)_1,	IncFII_1	Col156_1,	ColRNAI_1,	Col(BS512)_1 |  
+| 167 |IncFIA_1,	IncFIB(AP001918)_1,	Col156_1,	Col156_1,	Col(BS512)_1,	Col(MG828)_1 | 
+| 1193 | IncB/O/K/Z_1,	IncX4_2	Col156_1,	Col(MG828)_1,	Col(MG828)_1 |
+| 405 |IncY_1,	Col(MP18)_1 |  
+| 744 | IncY_1	IncB/O/K/Z_2,	IncI1_1_Alpha,	IncFIC(FII)_1,	IncX3_1	IncFIB(AP001918)_1,	Col(MG828)_1 | 
+| 405 | 
+IncY_1,	Col156_1,	Col(MP18)_1|   
+| 1193 |IncI1_1_Alpha,	ColRNAI_1,	Col156_1,	ColRNAI_1,	Col(BS512)_1,	Col(MG828)_1,	Col8282_1  |  
+| 405|IncY_1,	Col156_1,	Col(MP18)_1  | 
+| 167 |IncFIA_1,	IncFIB(AP001918)_1,	IncFII_1	Col156_1,	Col8282_1,	ColRNAI_1,	Col(BS512)_1,	Col(MG828)_1 |  
+| 405 | IncFII(29)_1_pUTI89,	IncFIB(AP001918)_1,	Col156_1,	Col156_1,	Col8282_1,	Col(MG828)_1 |  
+| 155 |IncB/O/K/Z_1,	IncX4_2	Col156_1,	Col(MG828)_1,	Col(MG828)_1  |  
+| 405 | Col(MP18)_1,	IncY_1 |   
 
 
 
