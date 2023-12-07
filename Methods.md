@@ -162,7 +162,7 @@ cat E_coli_Sequence_Types.tsv
    ### Interpretation
  The Sequence typing generated eight different STs. The strains that classified to ST405 and ST155 were accounted for 55.56% (n = 10). The STs represented by two strains were ST1193 (n = 2) and ST167 (n = 2). The remaining strains (n = 4) were singletons and represented their own ST.
 ###### Note:
-These results are identical to those of the other findings.
+These results are identical to those of the authers findings.
 
   # Step 3: AMR, virulence genes, and plasmids screening
 AMR stands for antimicrobial resistance, a significant global health concern. It refers to the ability of microorganisms (such as bacteria, viruses, parasites, and fungi) to resist the effects of medications designed to kill them or inhibit their growth.
@@ -219,6 +219,9 @@ blaCTX-M-27| | | | | | | | | | |
 | 405 |blaEC-15, blaCTX-M-27|aadA5, aph(3'')-Ib, aph(6)-Id |sul1, sul2 |tet(A) |mph(A) | | | |dfrA17| | |
 | 155 |blaEC-18, blaCTX-M-14| | | | | | | | | | |
 | 405 | blaEC-8, blaCTX-M-15 |aph(6)-Id, aph(3'')-Ib  |sul1 |tet(A) | | | |floR | | | |
+
+[AMR Results of the authers](https://www.frontiersin.org/files/Articles/455467/fmicb-10-01797-HTML/image_m/fmicb-10-01797-t002.jpg)
+
 
 # Virulence genes
 
