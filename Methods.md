@@ -198,26 +198,27 @@ echo "ARG screening was done successfully!"
 ### Output
 #### AMR genes
 
-|STs|Beta-lactam|Aminoglycosides|sulfonamides|Tetracycline|MLS B|Fluoroquinolne|Fosfomycin|Phenicol|Trimetroprime|colistin|
-|:- |:- |:- |:- |:- |:- |:- |:-|:- |:- |:- |
-| 88 |  | | | | | | | | | |
-|1722| | | | | | | | | | |
-| 155| | | | | | | | | | |
-| 405 | | | | | | | | | | |
-|38 | | | | | | | | | | | |  
-| 155 | |  | | | | | | |  | | 
-| 167 | | | | | | | | |  | | 
-| 1193 |  |  | | | | | | |  | | 
-| 155 |  |  | | | | | | |  | | 
-| 405 | |  | | | | | | |  | | 
-| 744 |  |  | | | | | | |  | | 
-| 405 |  |  | | | | | | |  | | 
-| 1193 |  |  | | | | | | |  | | 
-| 405|  | | | | | | | |  | | 
-| 167 | | | | | | | | |  | | 
-| 405 |  | | | | | | | |  | | 
-| 155 |  |  | | | | | | |  | | 
-| 405 |  |  | | | | | | |  | | 
+|STs|Beta-lactam|Aminoglycosides|sulfonamides|Tetracycline|MLS B|Fluoroquinolne|Fosfomycin|Phenicol|Trimetroprime|Bleomycin| Colistin|
+|:- |:- |:- |:- |:- |:- |:- |:-|:- |:- |:- | |
+| 88 | blaEC-13, blaCTX-M-14|aadA2, aadA1, aac(3)-IVa, aph(4)-Ia,aph(3')-Ia |sul2, sul3|tet(B) | | |fosA3 |cmlA1, floR |dfrA12 | | |
+|1722| blaEC-19, 
+blaCTX-M-27| | | | | | | | | | |
+| 155|blaEC-18, blaCTX-M-14 | | | | | | | | | | |
+| 405 |blaCTX-M-15, blaEC-8 |aph(6)-Id, aph(3'')-Ib | sul2|tet(A) | | | |floR,  | | | |
+|38 |blaEC-8, blaCTX-M-14 | aadA5, aac(3)-IId |sul1 | |mph(A) | | | | | dfrA17| |  |
+| 155 | blaEC-18, blaCTX-M-14|  | | | | | | |  | | |
+| 167 |blaEC-15, blaCTX-M-15, blaCTX-M-27 |aadA5, aac(3)-IIe |sul1 | tet(B)|mph(A), erm(B) | | | |dfrA17  | | |
+| 1193 |blaEC-5, blaTEM-1, blaCTX-M-14  | aph(3'')-Ib, aph(6)-Id, aac(6')-Ib-AKT, aac(3)-IId | sul2| tet(A)| | | | cmlA1|  | | |
+| 155 | blaEC-18, blaCTX-M-14 |  | | | | | | |  | | 
+| 405 |blaCTX-M-15, blaEC-8 | aph(6)-Id, aph(3'')-Ib | sul2| tet(A)| | | |floR |  | | 
+| 744 | blaEC, blaNDM-5, blaTEM-1, blaCTX-M-14 |rmtB1, aph(6)-Id, aph(3'')-Ib, aph(3')-IIa, aac(3)-IVa |sul2 |tet(B) |mph(A) |oqxB, oqxA | fosA3 |floR |dfrA17  |ble-MBL, bleO |mcr-1.1| 
+| 405 |  |  | | | | | | |  | | |
+| 1193 |  |  | | | | | | |  | | |
+| 405|  | | | | | | | |  | | |
+| 167 | | | | | | | | |  | | |
+| 405 |  | | | | | | | |  | | |
+| 155 |  |  | | | | | | |  | | |
+| 405 |  |  | | | | | | |  | | |
 
 # Virulence genes
 
