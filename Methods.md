@@ -259,8 +259,7 @@ echo "ARG screening was done successfully!"
 | 1193 | IncB/O/K/Z_1,	IncX4_2	Col156_1,	Col(MG828)_1,	Col(MG828)_1 |
 | 405 |IncY_1,	Col(MP18)_1 |  
 | 744 | IncY_1	IncB/O/K/Z_2,	IncI1_1_Alpha,	IncFIC(FII)_1,	IncX3_1	IncFIB(AP001918)_1,	Col(MG828)_1 | 
-| 405 | 
-IncY_1,	Col156_1,	Col(MP18)_1|   
+| 405 | IncY_1,	Col156_1,	Col(MP18)_1|   
 | 1193 |IncI1_1_Alpha,	ColRNAI_1,	Col156_1,	ColRNAI_1,	Col(BS512)_1,	Col(MG828)_1,	Col8282_1  |  
 | 405|IncY_1,	Col156_1,	Col(MP18)_1  | 
 | 167 |IncFIA_1,	IncFIB(AP001918)_1,	IncFII_1	Col156_1,	Col8282_1,	ColRNAI_1,	Col(BS512)_1,	Col(MG828)_1 |  
