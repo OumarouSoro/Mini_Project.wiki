@@ -273,3 +273,6 @@ echo "ARG screening was done successfully!"
 # Step 4: Phylogeny
 Phylogeny refers to the evolutionary history and relationships among a group of organisms. A phylogenetic tree shows the evolutionary connections between different species, depicting how they have evolved and diverged from a common ancestor over time. Scientists use various methods, including molecular biology, genetics, morphology, and fossil records, to reconstruct phylogenetic trees and understand the evolutionary relationships among different species. These trees help us comprehend the evolutionary paths, genetic connections, and diversity of life on Earth.
 To determine the relatedness between the 18 _E. coli_ strains, we used an online tool called [CSIPhylogeny](https://cge.food.dtu.dk/services/CSIPhylogeny/) that build the tree based on Single Nucleotide Polymorphisms (SNPs). It calls SNPs, filters them, does site validation, and infers a phylogeny based on the concatenated alignment of the high-quality SNPs.
+
+### Output
+[Phylogenetic tree](https://cge.food.dtu.dk//cgi-bin/webface.fcgi?jobid=657183E7000056B009F2FAD2)
