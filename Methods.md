@@ -267,7 +267,9 @@ echo "ARG screening was done successfully!"
 | 155 |IncB/O/K/Z_1,	IncX4_2	Col156_1,	Col(MG828)_1,	Col(MG828)_1  |  
 | 405 | Col(MP18)_1,	IncY_1 |   
 
+### Note
 
+[Virulenfinder 2.0](https://cge.food.dtu.dk/services/VirulenceFinder/), [Plasmidfinder 2.0](https://cge.food.dtu.dk/services/PlasmidFinder/), and [ResFinder](http://genepi.food.dtu.dk/resfinder) are some online tools of the Centre for Genetic Epidemiology that serve to determine virulence genes, plasmids, and AMR genes. But for this mini-project, we used the command line for the Antimicrobial Resistance Genes (ARGs) screening.
 
 
 # Step 4: Phylogeny
