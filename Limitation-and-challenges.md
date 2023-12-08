@@ -4,5 +4,5 @@
 3. performing some analyses, like building the phylogenetic tree
 
 # Limitations
-1. time constraints
-2. Not all the analyses in the paper were reproduced during this mini-project.
+
+Not all the analyses in the paper were reproduced during this mini-project, especially the metagenomics analyses.
