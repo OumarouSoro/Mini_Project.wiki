@@ -14,4 +14,4 @@ Studies have shown that ESBL genes can be found not only in _E. coli_ strains fr
 # Objective
 The aim of the study was to investigate the resistome in a Wastewater treatment plants (WWTP) of pharmaceutical industry in China through whole genome sequencing (WGS) and metagenomic approaches. 
 
-The objective of the mini-project is to reproduce the dry lab analysis of the paper, especially the **strain typing, resistance determinants screening, and construct a phylogenetic tree**.
+The objective of the mini-project was to reproduce the dry lab analysis of the paper, especially the **strain typing, resistance determinants screening, and construct a phylogenetic tree**.
