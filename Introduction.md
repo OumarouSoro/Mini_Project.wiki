@@ -9,6 +9,7 @@ In bacteria, genes responsible for antibiotic resistance and virulence can be fo
 3. **Transposons**: These are DNA sequences capable of moving within the genome. Transposons may contain genes encoding antibiotic resistance or virulence factors, and their ability to move around the genome can facilitate the spread of these genes within bacterial populations.
 
 4. **Integrons**: These genetic elements are platforms that can capture, integrate, and express gene cassettes. Integrons often contain genes for antibiotic resistance, and they play a role in the acquisition and dissemination of resistance genes among bacteria.
+
 Studies have shown that ESBL genes can be found not only in _E. coli_ strains from clinical origin but also from environmental sources like wastewater as they serve as vast reservoirs and environmental suppliers of ARB and antimicrobial resistance genes (ARGs).
 # Objective
 The aim of the study was to investigate the resistome in a Wastewater treatment plants (WWTP) of pharmaceutical industry in China through whole genome sequencing (WGS) and metagenomic approaches. 
