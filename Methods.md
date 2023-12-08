@@ -243,7 +243,10 @@ echo "ARG screening was done successfully!"
 | 167 |fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	espX1,	espY1,	ompA,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	espL1,	espL4,	espX4,	espX5,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	csgB,	csgD,	csgF,	csgG,	aslA,	fyuA,	ybtE,	ybtT,	ybtU,	irp1,	irp2,	ybtA,	ybtP,	ybtQ,	ybtX,	ybtS,	yagV/ecpE,	yagW/ecpD,	yagX/ecpC,	yagY/ecpB,	yagZ/ecpA,	ykgK/ecpR,	fdeC,	iutA,	iucD,	iucC,	iucB,	iucA,	papX |  
 | 405 |csgB,	csgD,	csgF,	csgG,	aslA,	ompA,	entD,	fepA,	fes,	entF,	fepC,	fepG,	fepD,	entS,	fepB,	entC,	entE,	entB,	entA,	fyuA,	ybtE,	ybtT,	ybtU,	irp1,	irp2,	ybtA,	ybtP,	ybtQ,	ybtX,	ybtS,	espL1,	yagW/ecpD,	yagV/ecpE,	fdeC,	kpsD,	gspM,	gspL,	gspK,	gspJ,	gspI,	gspH,	gspG,	gspF,	gspE,	gspD,	gspC,	iucA,	iucB,	iucC,	iucD,	iutA,	espL4,	senB,	fimH,	papE,	papF,	papX,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	papI,	papB,	kpsM,	espX1  | 
 | 155 |espL1,	espX4,	espX5,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	csgB,	csgD,	csgF,	csgG,	espX1,	ompA,	gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	espR1  |  
-| 405 |gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	kpsM,	kpsD,	papB,	papI,	espY1,	espX1,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	espL1,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	aslA,	espY4,	csgB,	csgD,	csgF,	csgG,	espY3,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	espX5,	papX,	ompA,	chuS,	shuA,	shuT,	chuW,	shuX,	chuY,	chuU,	chuV,	espX4,	espL4  |   
+| 405 |gspC,	gspD,	gspE,	gspF,	gspG,	gspH,	gspI,	gspJ,	gspK,	gspL,	gspM,	kpsM,	kpsD,	papB,	papI,	espY1,	espX1,	entA,	entB,	entE,	entC,	fepB,	entS,	fepD,	fepG,	fepC,	entF,	fes,	fepA,	entD,	espL1,	fdeC,	ykgK/ecpR,	yagZ/ecpA,	yagY/ecpB,	yagX/ecpC,	yagW/ecpD,	yagV/ecpE,	aslA,	espY4,	csgB,	csgD,	csgF,	csgG,	espY3,	ybtS,	ybtX,	ybtQ,	ybtP,	ybtA,	irp2,	irp1,	ybtU,	ybtT,	ybtE,	fyuA,	fimB,	fimE,	fimA,	fimI,	fimC,	fimD,	fimF,	fimG,	fimH,	espX5,	papX,	ompA,	chuS,	shuA,	shuT,	chuW,	shuX,	chuY,	chuU,	chuV,	espX4,	espL4  |
+
+## Note
+According to the authors, ST88 strain encoded seven virulence genes (gad, iroN, mchF, ireA, iss, celb, and tsh), the highest number of virulence genes but we found that this strain ST88 harbor **81 virulence genes**.   
 
 # Plasmids
 
@@ -268,6 +271,7 @@ echo "ARG screening was done successfully!"
 | 405 | Col(MP18)_1,	IncY_1 |   
 
 ### Note
+17 out of 18 strains were predicted to harbor plasmids according to the authors. Actually, **all the 18 strains** harborded plasmids.
 
 [Virulenfinder 2.0](https://cge.food.dtu.dk/services/VirulenceFinder/), [Plasmidfinder 2.0](https://cge.food.dtu.dk/services/PlasmidFinder/), and [ResFinder](http://genepi.food.dtu.dk/resfinder) are some online tools of the Centre for Genetic Epidemiology that serve to determine virulence genes, plasmids, and AMR genes. But for this mini-project, we used the command line for the Antimicrobial Resistance Genes (ARGs) screening.
 
